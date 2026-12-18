@@ -1,0 +1,17 @@
+{
+  "name": "ent-charter-capital-increase",
+  "displayName": "Thủ tục tăng vốn điều lệ và xác nhận góp vốn đủ hạn",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ent-charter-capital-increase",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thủ tục tăng vốn điều lệ và xác nhận góp vốn đủ hạn - lập hồ sơ tăng vốn điều lệ cho Công ty TNHH và Công ty Cổ phần, lựa chọn phương thức góp vốn hợp pháp | AI Skill Pháp lý DN",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ent-charter-capital-increase cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ent-charter-capital-increase"
+  ]
+}
